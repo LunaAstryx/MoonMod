@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "moon_mod",
+	"version": "${version}",
+	"name": "Moon Mod",
+	"description": "Me want Moon",
+	"authors": [
+		"LunaAstryx"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/moon-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lunaastryx.moon_mod.MoonMod"
+		],
+		"client": [
+			"lunaastryx.moon_mod.MoonModClient"
+		],
+		"fabric-datagen": [
+			"lunaastryx.moon_mod.MoonModDataGenerator"
+		]
+	},
+	"mixins": [
+		"moon-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
