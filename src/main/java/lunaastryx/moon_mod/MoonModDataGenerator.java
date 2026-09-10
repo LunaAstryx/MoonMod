@@ -1,11 +1,11 @@
 package lunaastryx.moon_mod;
 
-import lunaastryx.moon_mod.datagen.ModBlockTagProvider;
-import lunaastryx.moon_mod.datagen.ModItemTagProvider;
-import lunaastryx.moon_mod.datagen.ModLootTableProvider;
-import lunaastryx.moon_mod.datagen.ModModelProvider;
+import lunaastryx.moon_mod.datagen.*;
+import lunaastryx.moon_mod.world.dimension.ModDimensions;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.minecraft.registry.RegistryBuilder;
+import net.minecraft.registry.RegistryKeys;
 
 public class MoonModDataGenerator implements DataGeneratorEntrypoint {
 	@Override
@@ -16,5 +16,12 @@ public class MoonModDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModItemTagProvider::new);
 		pack.addProvider(ModLootTableProvider::new);
 		pack.addProvider(ModModelProvider::new);
+
+		pack.addProvider(ModWorldGenerator::new);
+	}
+
+	@Override
+	public void buildRegistry(RegistryBuilder registryBuilder) {
+		registryBuilder.addRegistry(RegistryKeys.DIMENSION_TYPE, ModDimensions::bootstrapType);
 	}
 }

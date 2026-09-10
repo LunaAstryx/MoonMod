@@ -1,0 +1,36 @@
+{
+  "type": "moon_mod:moon_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "minecraft:stony_shore",
+          "parameters": {
+            "temperature": -2,
+            "humidity": -2,
+            "continentalness": 1,
+            "erosion": 2,
+            "weirdness": 1,
+            "depth": -2,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:stony_peaks",
+          "parameters": {
+            "temperature": -2,
+            "humidity": -1,
+            "continentalness": 2,
+            "erosion": 2,
+            "weirdness": 0,
+            "depth": -2,
+            "offset": 1
+          }
+        }
+      ]
+    }
+  }
+}
