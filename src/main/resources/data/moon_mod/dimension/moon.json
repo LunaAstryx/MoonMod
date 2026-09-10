@@ -19,7 +19,7 @@
           }
         },
         {
-          "biome": "minecraft:stony_peaks",
+          "biome": "moon_mod:moon",
           "parameters": {
             "temperature": -2,
             "humidity": -1,

@@ -1,6 +1,7 @@
 package lunaastryx.moon_mod;
 
 import lunaastryx.moon_mod.datagen.*;
+import lunaastryx.moon_mod.world.biome.ModBiomes;
 import lunaastryx.moon_mod.world.dimension.ModDimensions;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
@@ -22,6 +23,7 @@ public class MoonModDataGenerator implements DataGeneratorEntrypoint {
 
 	@Override
 	public void buildRegistry(RegistryBuilder registryBuilder) {
+		registryBuilder.addRegistry(RegistryKeys.BIOME, ModBiomes::bootstrap);
 		registryBuilder.addRegistry(RegistryKeys.DIMENSION_TYPE, ModDimensions::bootstrapType);
 	}
 }
