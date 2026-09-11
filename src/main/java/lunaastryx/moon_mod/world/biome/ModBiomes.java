@@ -33,8 +33,6 @@ public class ModBiomes {
         DefaultBiomeFeatures.addAmethystGeodes(builder);
         DefaultBiomeFeatures.addDungeons(builder);
         DefaultBiomeFeatures.addMineables(builder);
-        DefaultBiomeFeatures.addSprings(builder);
-        DefaultBiomeFeatures.addFrozenTopLayer(builder);
     }
 
     public static Biome moonBiome(Registerable<Biome> context) {
@@ -49,13 +47,6 @@ public class ModBiomes {
         DefaultBiomeFeatures.addExtraGoldOre(biomeBuilder);
         DefaultBiomeFeatures.addFossils(biomeBuilder);
 
-        biomeBuilder.feature(GenerationStep.Feature.VEGETAL_DECORATION, VegetationPlacedFeatures.TREES_PLAINS);
-        DefaultBiomeFeatures.addForestFlowers(biomeBuilder);
-        DefaultBiomeFeatures.addLargeFerns(biomeBuilder);
-
-        DefaultBiomeFeatures.addDefaultMushrooms(biomeBuilder);
-        DefaultBiomeFeatures.addDefaultVegetation(biomeBuilder);
-
         return new Biome.Builder()
                 .precipitation(true)
                 .downfall(0.9f)
@@ -63,9 +54,9 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
-                        .waterColor(0xe82e3b)
-                        .waterFogColor(0xbf1b26)
-                        .skyColor(0x30c918)
+                        .waterColor(0x211b71)//211B7D
+                        .waterFogColor(0x1a1563)//#1A1563
+                        .skyColor(0x1b0f33)//#1B0F33
                         .grassColor(0x7f03fc)
                         .foliageColor(0xd203fc)
                         .fogColor(0x22a1e6)

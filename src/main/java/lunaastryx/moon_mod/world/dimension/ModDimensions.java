@@ -25,8 +25,8 @@ public class ModDimensions {
     public static void bootstrapType(Registerable<DimensionType> context) {
         context.register(MOON_DIM_TYPE, new DimensionType(
                 OptionalLong.of(12000), // fixedTime
-                false, // hasSkylight
-                false, // hasCeiling
+                true, // hasSkylight
+                true, // hasCeiling
                 false, // ultraWarm
                 true, // natural
                 1.0, // coordinateScale
