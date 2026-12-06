@@ -1,1 +1,16 @@
-// 1.20.1	2026-09-11T17:14:53.0119243	Moon Mod/Model Definitions
+// 1.20.1	2026-11-21T17:59:05.554168	Moon Mod/Model Definitions
+1f288b6adff3ec257214119750f8be7480e25675 assets\moon_mod\models\block\blueberry_leaves.json
+a403e1f7e4355445dba50f70ca5365be855a7939 assets\moon_mod\blockstates\stripped_blueberry_log.json
+ddc25fcb046dae285d71ff618d25d04acaf1c603 assets\moon_mod\blockstates\stripped_blueberry_wood.json
+455ceb89fc93c33aa1f03ab0dfb81bdd3850f2d7 assets\moon_mod\blockstates\blueberry_leaves.json
+9eee360202e018072932196f418f1632b674894d assets\moon_mod\models\block\blueberry_planks.json
+752937482e07f755bc5e539c40100da8f34fa2da assets\moon_mod\blockstates\blueberry_planks.json
+55478536e225d115365814f6739f3706736e69da assets\moon_mod\models\block\stripped_blueberry_wood.json
+75b1c632eeb6309abeca7855a717ccdc9604ff12 assets\moon_mod\blockstates\blueberry_wood.json
+3c69904096f0d5605a9acab9616943c2460a9b41 assets\moon_mod\models\block\stripped_blueberry_log.json
+956ca08b95c3c7c8b65a2bb99679b32b06c157a0 assets\moon_mod\models\block\stripped_blueberry_log_horizontal.json
+a504e0bcc4b6dd31ab69d82efcc19914748c236a assets\moon_mod\models\item\puffer_armor_trim_smithing_template.json
+72db9833fb7ef96527ad04ffaacfa670451c02a3 assets\moon_mod\models\block\blueberry_log.json
+c420caac9bc2dbbd7511513c79c035f2a9088155 assets\moon_mod\models\block\blueberry_log_horizontal.json
+029ca59cd67fc74e147e7d13fad196d7871e2294 assets\moon_mod\blockstates\blueberry_log.json
+14f8b15a911ff691e656effbf71b9688a2e11350 assets\moon_mod\models\block\blueberry_wood.json

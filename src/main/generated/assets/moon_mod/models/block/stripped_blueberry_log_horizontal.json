@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "moon_mod:block/stripped_blueberry_log_top",
+    "side": "moon_mod:block/stripped_blueberry_log"
+  }
+}

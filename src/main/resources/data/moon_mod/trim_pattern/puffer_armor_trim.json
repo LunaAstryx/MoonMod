@@ -1,0 +1,7 @@
+{
+  "asset_id": "minecraft:puffer_armor_trim",
+  "description": {
+    "translate": "trim_pattern.moon_mod.puffer_armor_trim"
+  },
+  "template_item": "moon_mod:puffer_armor_trim_smithing_template"
+}

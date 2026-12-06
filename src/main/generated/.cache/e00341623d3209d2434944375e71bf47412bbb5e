@@ -1,1 +1,11 @@
-// 1.20.1	2026-09-11T17:14:53.0134288	Moon Mod/Block Loot Tables
+// 1.20.1	2026-11-21T17:59:05.5563774	Moon Mod/Block Loot Tables
+26475b92a079561c4b5dcea2e3b7a963233dc0c2 data\moon_mod\loot_tables\blocks\blueberry_leaves.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_trapdoor.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_stairs.json
+42ae88b086c4ee1cdd736d62a845d606deb57c80 data\moon_mod\loot_tables\blocks\blueberry_door.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_fence.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_planks.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_button.json
+58f8d7d9a5400544627ba5fd38c146f616273110 data\moon_mod\loot_tables\blocks\blueberry_slab.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_pressure_plate.json
+2b2a4bde1a1c86393b28fa3ff9b81ef1ddeed22d data\moon_mod\loot_tables\blocks\blueberry_fence_gate.json

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "moon_mod:blueberry_planks"
+    }
+  },
+  "result": {
+    "item": "moon_mod:blueberry_door",
+    "count": 3
+  }
+}

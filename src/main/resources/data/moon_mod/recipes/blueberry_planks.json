@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": [
+{
+  "item": "moon_mod:blueberry_log"
+},
+{
+  "item": "moon_mod:stripped_blueberry_log"
+},
+      {
+        "item": "moon_mod:blueberry_wood"
+      },
+      {
+        "item": "moon_mod:stripped_blueberry_wood"
+      }
+    ]
+  },
+  "result": {
+    "item": "moon_mod:blueberry_planks",
+    "count": 4
+  }
+}

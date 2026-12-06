@@ -1,1 +1,10 @@
-// 1.20.1	2026-09-11T17:14:53.0095905	Moon Mod/Tags for minecraft:block
+// 1.20.1	2026-11-21T17:59:05.5519514	Moon Mod/Tags for minecraft:block
+9e1551af6abff656500e175becdc6d7ec0d6dcc3 data\minecraft\tags\blocks\stairs.json
+39d9a98cbcc4e14368b732693d12ce3f1d2cf74c data\minecraft\tags\blocks\leaves.json
+d542c7a2eb957eb99db40972efdf0461fa39619c data\minecraft\tags\blocks\mineable\axe.json
+51f2898db560133ee95fcd74ffc07de19d5bbebe data\minecraft\tags\blocks\fences.json
+6aa0e0a79d364b1bcce75c32e8249bcae98b90c5 data\minecraft\tags\blocks\fence_gates.json
+9c466b2f565ff12d91782f58df6a13f57b4f0650 data\minecraft\tags\blocks\slabs.json
+6e2d7d20486bb4eb7744796f7f98272207e3c7c2 data\minecraft\tags\blocks\planks.json
+74b3edb8bbd963a35c0217bd81a028c55c2f22d5 data\minecraft\tags\blocks\beacon_base_blocks.json
+e91a47e4ff992cec08571935ea6c26c3ffdf4e6d data\minecraft\tags\blocks\logs_that_burn.json

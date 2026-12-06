@@ -1,4 +1,4 @@
-{
+ {
   "type": "moon_mod:moon_type",
   "generator": {
     "type": "minecraft:noise",
@@ -26,7 +26,7 @@
             "continentalness": 2,
             "erosion": 2,
             "weirdness": 0,
-            "depth": -2,
+            "depth": 2,
             "offset": 1
           }
         }

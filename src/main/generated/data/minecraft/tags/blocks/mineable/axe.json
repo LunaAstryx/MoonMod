@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "moon_mod:blueberry_planks",
+    "moon_mod:blueberry_log",
+    "moon_mod:blueberry_wood",
+    "moon_mod:stripped_blueberry_log",
+    "moon_mod:stripped_blueberry_wood",
+    "moon_mod:blueberry_door",
+    "moon_mod:blueberry_trapdoor",
+    "moon_mod:blueberry_button",
+    "moon_mod:blueberry_pressure_plate",
+    "moon_mod:blueberry_slab",
+    "moon_mod:blueberry_stairs",
+    "moon_mod:blueberry_fence",
+    "moon_mod:blueberry_fence_gate"
+  ]
+}

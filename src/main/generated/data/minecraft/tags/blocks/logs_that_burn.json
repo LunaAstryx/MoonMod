@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "moon_mod:blueberry_log",
+    "moon_mod:stripped_blueberry_log",
+    "moon_mod:blueberry_wood",
+    "moon_mod:stripped_blueberry_wood"
+  ]
+}

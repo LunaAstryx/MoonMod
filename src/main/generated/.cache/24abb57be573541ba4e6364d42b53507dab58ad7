@@ -1,1 +1,5 @@
-// 1.20.1	2026-09-11T17:14:53.0134288	Moon Mod/Tags for minecraft:item
+// 1.20.1	2026-11-21T17:59:05.5553772	Moon Mod/Tags for minecraft:item
+0140c403834e21308623168927f1bd151b5d918b data\minecraft\tags\items\beacon_payment_items.json
+d31af739f3c96796af60170a891704cbe970fea0 data\minecraft\tags\items\trim_templates.json
+5c8c36a1bfe7facb2ab6dae7f921fe10089ce5e0 data\minecraft\tags\items\logs_that_burn.json
+e7266a3af3b5e27adb4d632f80f4b1f515e75683 data\minecraft\tags\items\planks.json

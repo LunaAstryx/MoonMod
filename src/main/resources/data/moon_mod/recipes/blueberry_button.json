@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "moon_mod:blueberry_planks"
+    }
+  ],
+  "result": {
+    "item": "moon_mod:blueberry_button",
+    "count": 1
+  }
+}
